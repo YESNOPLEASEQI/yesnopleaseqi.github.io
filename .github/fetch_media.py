@@ -14,6 +14,7 @@ def fetch(a):
  path=Path(a["path"])
  assert len(path.parts)==2 and path.parts[0] in ("work","audio") and ".." not in path.parts
  target=Path("site/bojin-portfolio")/path
+ target.parent.mkdir(parents=True, exist_ok=True)
  temp=target.with_suffix(target.suffix+".part")
  for attempt in range(3):
   try:
