@@ -1,0 +1,265 @@
+{
+  "source_revision": "99409ca81bfc2aebc0b4ec18822a61dc958a9c34",
+  "assets": [
+    {
+      "path": "work/ai-storyboard-cert.jpg",
+      "size": 329334,
+      "sha256": "4ecb44bed7fbe162bdaed65b817cdc3164b9df1be30dc3e9ae19699ac591775d"
+    },
+    {
+      "path": "work/ai-storyboard-video-poster.jpg",
+      "size": 72348,
+      "sha256": "1e8b5b491cfe6cf186e345bc7130468d1e49e16aecde4ed58cc243f4d9bf9ccb"
+    },
+    {
+      "path": "work/ai-storyboard.mp4",
+      "size": 4929314,
+      "sha256": "258c47c19ed37b61344f4bb752f26e72cd92784096effed3012a658a298ff119"
+    },
+    {
+      "path": "work/cangminghao-characters.png",
+      "size": 3426966,
+      "sha256": "a2ab9c8ae2d908a8f157af1d70f10b44fb5e41be2d14c961e8188d35775972d6"
+    },
+    {
+      "path": "work/cangminghao-cover.png",
+      "size": 2040792,
+      "sha256": "2d431e20ea1436267bbb0c44db71ffd677a30b33ddcd7ec6d2e7eda23164d076"
+    },
+    {
+      "path": "work/cangminghao-demo-poster.jpg",
+      "size": 44975,
+      "sha256": "00d0ae5dab70a360683e24a6f45c53139233e37f9b0abdb68ed523861ed9c382"
+    },
+    {
+      "path": "work/cangminghao-demo-web.mp4",
+      "size": 95928448,
+      "sha256": "b9e8909c84810fc17d107318d587484c86a120c227994eef8395b08fd3fc31c7"
+    },
+    {
+      "path": "work/cangminghao-scene.png",
+      "size": 2504373,
+      "sha256": "6414ec6ec0ee5c3f3cb73545fd26207a969c29ea7eb5d73827289017d4ad09ab"
+    },
+    {
+      "path": "work/dore-museum-heavenly-shaft-cover.webp",
+      "size": 251394,
+      "sha256": "23c37567b91b627f3f2b1971509528ace3c36e6d9a4d1b7d3284181adf2de561"
+    },
+    {
+      "path": "work/dore-museum-heavenly-shaft-poster.webp",
+      "size": 191388,
+      "sha256": "945b89e64a43a621156089a479a0b3edb061d9ec47b05267b655ac5a98a2f0a8"
+    },
+    {
+      "path": "work/dore-museum-heavenly-shaft.mp4",
+      "size": 30097693,
+      "sha256": "7fe886b23f1d4dd1ca4b5ebe957c248e525dcbe5b0020ae5b16727c62360feb6"
+    },
+    {
+      "path": "work/dore-museum-infinite-gallery-poster.webp",
+      "size": 92972,
+      "sha256": "c0472d02a70e3bc1653bc7fe0a4cdc6246e72dfcc1d46a2b84e0d7d451e7f5b2"
+    },
+    {
+      "path": "work/dore-museum-infinite-gallery.mp4",
+      "size": 12229254,
+      "sha256": "480313ec1188ba294156a1205d5fa28491afc8281404bd8cc751d08bd3ef5107"
+    },
+    {
+      "path": "work/dore-museum-oracle-hall-poster.webp",
+      "size": 81778,
+      "sha256": "e3b2b770a09c4c8f4a33bd3db801e29a33aabb03763ff766c54ed8f16b72e3d0"
+    },
+    {
+      "path": "work/dore-museum-oracle-hall.mp4",
+      "size": 2159775,
+      "sha256": "0aef337bcc10434f3449604c492ef12e86005e9ca27919f5b75f67d5667d9e12"
+    },
+    {
+      "path": "work/film-memory-poster.jpg",
+      "size": 48789,
+      "sha256": "4d3bf01d04ec87e3682724b3a82b370991552b1cb189f208f239477bfdb17d66"
+    },
+    {
+      "path": "work/film-memory-preview.mp4",
+      "size": 261471,
+      "sha256": "51f0308845c20d21d92c699bfc8930d58b25fba56f0ac140fc277db8d7d427d3"
+    },
+    {
+      "path": "work/film-memory-track.png",
+      "size": 105869,
+      "sha256": "ace955171f0699be522536db6d3bf3402a79eb7fb01d6dd5bee0d82a65f3b318"
+    },
+    {
+      "path": "work/film-memory.mp4",
+      "size": 5257848,
+      "sha256": "c05d4fae2a06376fabec2ef497f7854f37b80e73b0a4213e09072e8be26c6fcd"
+    },
+    {
+      "path": "work/garden-and-nightingale-preview.mp4",
+      "size": 136796,
+      "sha256": "6048aa64f6e7f48726cd1a5b37e10af53c4a63d2e900d8ab31e747258d63ab46"
+    },
+    {
+      "path": "work/garden-and-nightingale.mp4",
+      "size": 2831363,
+      "sha256": "219880e15d568090cdae644ea6b5bad6f10dd87ee324eac0aa19d3bb81ec86e9"
+    },
+    {
+      "path": "work/garden-interaction.jpg",
+      "size": 44426,
+      "sha256": "450c7f08c8e8e63167354238ee4ab0285f24f4eba4d4387a052e94b81495208e"
+    },
+    {
+      "path": "work/garden-poster.jpg",
+      "size": 60956,
+      "sha256": "c55955f49461eeaa1fd4cc4a77074907e64af860d855bad45d71ce523f1d24c4"
+    },
+    {
+      "path": "work/garden-scene-01.jpg",
+      "size": 56636,
+      "sha256": "fee74232b0013b4df0dd5b4b051e03cfbb58cf8941de89c481b544e2f310e56c"
+    },
+    {
+      "path": "work/gene-agent-output-poster.jpg",
+      "size": 23374,
+      "sha256": "7245477ff5b8b0dc474c33c052d4ad5a2d470aa425c95d26ad3524ffcc9662b4"
+    },
+    {
+      "path": "work/gene-agent-output.mp4",
+      "size": 4671352,
+      "sha256": "a6d161ffb3f7173b56c0853b6938c1fb00b0ab6f5b27b859225a2fdee3ac5892"
+    },
+    {
+      "path": "work/gene-agent-poster.jpg",
+      "size": 68407,
+      "sha256": "a86fb9f39bd50d18906c5bafc2ee509c1f1ebed29c18a4228cbf1f4c99257a84"
+    },
+    {
+      "path": "work/gene-agent-preview.mp4",
+      "size": 133483,
+      "sha256": "62abbdcbca74a6fdef7735b26dee3d41162fb80a7ec5bec22c23c2b942a3f401"
+    },
+    {
+      "path": "work/gene-agent.mp4",
+      "size": 6554821,
+      "sha256": "99bcf1239e71490324834608736bc7d6ca5c3c066e10a980d9604d58e76a1995"
+    },
+    {
+      "path": "work/hongguo-01.png",
+      "size": 4210057,
+      "sha256": "7beca2ba4aec89911764b092218e20de22b8258f792d0c7005de2f8dc9e50fd6"
+    },
+    {
+      "path": "work/hongguo-02.png",
+      "size": 3480775,
+      "sha256": "a926a3130b59eaa1d49eb782213520ec025a6ccf6448fdb4ba629b9ca5dc1a21"
+    },
+    {
+      "path": "work/hongguo-03.png",
+      "size": 2496712,
+      "sha256": "b1cadb0c722f61b78ad057b56f1e7c507345287ecc7f0138261659346db78eb3"
+    },
+    {
+      "path": "work/hongguo-base-frame.png",
+      "size": 3344979,
+      "sha256": "fb24a1e1c39a4eb878a15a2ba07c38d006943f80f2e3edd5d7a3b0d595f33de1"
+    },
+    {
+      "path": "work/hongguo-base-market.png",
+      "size": 3354387,
+      "sha256": "6613f16faa34e720e650eda0672baa8cc4e9bc8ab6ad6da7641a50df3891e161"
+    },
+    {
+      "path": "work/pause-lobby.png",
+      "size": 2043886,
+      "sha256": "2a8b3ec80f0649f7eafe3dce8e9d0dcac195ac1814c9b5fdcddd699697ecf302"
+    },
+    {
+      "path": "work/pause-pianist.png",
+      "size": 1773429,
+      "sha256": "10f0115457c1c8be54918818c8e46cc3e4d77fe3df1cb3b501d0b4f9380400d3"
+    },
+    {
+      "path": "work/pause-preview.mp4",
+      "size": 1982624,
+      "sha256": "bcfedddaad6b6c49972083eaa2aa2221d90900d4143ab802cf63ed08dcbfb89d"
+    },
+    {
+      "path": "work/pause-server.png",
+      "size": 1705209,
+      "sha256": "742077d06708abeb9884008ebc796a59328c21aaa1a6673b7cc7f642bf4b3136"
+    },
+    {
+      "path": "work/pause.mp4",
+      "size": 14489447,
+      "sha256": "a577065effb016f024cd726fff80cb2c74c2e19f67ec98ef661cca1c9ee790da"
+    },
+    {
+      "path": "work/super-individual-cert.jpg",
+      "size": 168604,
+      "sha256": "c831540c0f82b904b50a6460dc00bfbac7061bd5f606f959c9e17cee607575de"
+    },
+    {
+      "path": "work/super-individual-poster.jpg",
+      "size": 18225,
+      "sha256": "d30053c99dce5f9575fe4d7a0ae1f4c16d17e53f8c6dcd72e5ea622dd41290a8"
+    },
+    {
+      "path": "work/super-individual.mp4",
+      "size": 13088664,
+      "sha256": "1e7d25639b792333a29fb3ff124fb8fb3fcecac8d985fcbe4476cc7c4e814254"
+    },
+    {
+      "path": "work/unawake-piano.png",
+      "size": 2376134,
+      "sha256": "3d629a4d200bed333289fcaf7be0360d571153fc16a584efdc972c28f960f668"
+    },
+    {
+      "path": "work/unawake-preview.mp4",
+      "size": 3980836,
+      "sha256": "99151fe6312ed5df898f3c23f46e131999b0f7dc78fe105bb7b2c090983c4f66"
+    },
+    {
+      "path": "work/unawake-room.png",
+      "size": 2857196,
+      "sha256": "50968ae35ae8dd2534ddb108bbd4841171c6f2e77b136f4ba3008d07390078e0"
+    },
+    {
+      "path": "work/unawake-sea.png",
+      "size": 3091055,
+      "sha256": "fd9041fcba6de6c7b95ad2f5c110bb61fe38c80f05564b0e8620eb14804e477a"
+    },
+    {
+      "path": "work/unawake-stairs.png",
+      "size": 3644545,
+      "sha256": "9f7c5641039ebe7d4425442a738a767c4ad5fdba987fdd65d98dd46b3903dd79"
+    },
+    {
+      "path": "work/unawake.mp4",
+      "size": 35345079,
+      "sha256": "76cc69e1dc96d4816ad0a410486824573f79998b542a668ad5909ee8b48d00b6"
+    },
+    {
+      "path": "work/wangliang-feature-poster.webp",
+      "size": 63284,
+      "sha256": "f25a0b55df22335303f91122bdbb049735789e5dc14592ae17ca88fcdfd214eb"
+    },
+    {
+      "path": "work/wangliang-feature-web.mp4",
+      "size": 53471081,
+      "sha256": "c281b51e425b93d084ac070dcadb83cf471fd32a5a920aa0c0d5d8d4681ce410"
+    },
+    {
+      "path": "work/wangliang-film-still.webp",
+      "size": 64100,
+      "sha256": "d89f0886281f05a686dcf1b27cef12236ce0f5fe8880fd38a538164eae9d8d8f"
+    },
+    {
+      "path": "audio/interlude.m4a",
+      "size": 5218236,
+      "sha256": "cf052993ac20a971b682bdb2345cf7055c0c7a665a7ca51aae0348570dbeac66"
+    }
+  ]
+}
