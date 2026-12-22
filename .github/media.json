@@ -1,6 +1,16 @@
 {
-  "source_revision": "99409ca81bfc2aebc0b4ec18822a61dc958a9c34",
+  "source_revision": "617f68e74388ceccbd4117a76bc5e88f66deb541",
   "assets": [
+    {
+      "path": "audio/interlude.m4a",
+      "size": 5218236,
+      "sha256": "cf052993ac20a971b682bdb2345cf7055c0c7a665a7ca51aae0348570dbeac66"
+    },
+    {
+      "path": "work/agent-board.webp",
+      "size": 9278,
+      "sha256": "4f0cf8ea72a3a7ade15d94a642d2ffafa9b7ee6dfea9adb0e01c00c8f7a00886"
+    },
     {
       "path": "work/ai-storyboard-cert.jpg",
       "size": 329334,
@@ -42,6 +52,11 @@
       "sha256": "6414ec6ec0ee5c3f3cb73545fd26207a969c29ea7eb5d73827289017d4ad09ab"
     },
     {
+      "path": "work/continuum.svg",
+      "size": 8134,
+      "sha256": "2f7f9f53642227ef03d8a7d8efb642e436fd24883b70fbddf0c6a206539fb36f"
+    },
+    {
       "path": "work/dore-museum-heavenly-shaft-cover.webp",
       "size": 251394,
       "sha256": "23c37567b91b627f3f2b1971509528ace3c36e6d9a4d1b7d3284181adf2de561"
@@ -77,6 +92,11 @@
       "sha256": "0aef337bcc10434f3449604c492ef12e86005e9ca27919f5b75f67d5667d9e12"
     },
     {
+      "path": "work/film-match.webp",
+      "size": 21222,
+      "sha256": "0bab32f4b7ddd2d8fcc250731a8b39e02961a9920d961ba836825c73d225129c"
+    },
+    {
       "path": "work/film-memory-poster.jpg",
       "size": 48789,
       "sha256": "4d3bf01d04ec87e3682724b3a82b370991552b1cb189f208f239477bfdb17d66"
@@ -95,6 +115,16 @@
       "path": "work/film-memory.mp4",
       "size": 5257848,
       "sha256": "c05d4fae2a06376fabec2ef497f7854f37b80e73b0a4213e09072e8be26c6fcd"
+    },
+    {
+      "path": "work/film-results-preview.mp4",
+      "size": 159235,
+      "sha256": "104404b27fe6ae96fad98201ff47b8b08103a0ac1d1b54481983a1a61eb854db"
+    },
+    {
+      "path": "work/film-workflow-agent.svg",
+      "size": 5142,
+      "sha256": "d16d078c6d6eef6321adbabfd3f15ca48528e8bc9d4b80062d69810822edab20"
     },
     {
       "path": "work/garden-and-nightingale-preview.mp4",
@@ -147,9 +177,19 @@
       "sha256": "99bcf1239e71490324834608736bc7d6ca5c3c066e10a980d9604d58e76a1995"
     },
     {
+      "path": "work/gene-board.webp",
+      "size": 35364,
+      "sha256": "d36a8560876d87f21f65850dee820094f626c4e61de278d640801c1d2b2a15b3"
+    },
+    {
       "path": "work/hongguo-01.png",
       "size": 4210057,
       "sha256": "7beca2ba4aec89911764b092218e20de22b8258f792d0c7005de2f8dc9e50fd6"
+    },
+    {
+      "path": "work/hongguo-01.webp",
+      "size": 158722,
+      "sha256": "f9a399d2a0d7f9ae7b5928bd748fbe55656aaa104753bf838f5e11b938c2af10"
     },
     {
       "path": "work/hongguo-02.png",
@@ -157,9 +197,19 @@
       "sha256": "a926a3130b59eaa1d49eb782213520ec025a6ccf6448fdb4ba629b9ca5dc1a21"
     },
     {
+      "path": "work/hongguo-02.webp",
+      "size": 200956,
+      "sha256": "296f95318bd446ef26b0385f1e0201b477e0b17c41ede6640eb129cbef58a897"
+    },
+    {
       "path": "work/hongguo-03.png",
       "size": 2496712,
       "sha256": "b1cadb0c722f61b78ad057b56f1e7c507345287ecc7f0138261659346db78eb3"
+    },
+    {
+      "path": "work/hongguo-03.webp",
+      "size": 127960,
+      "sha256": "68d859410552960dcf90af929cfea6465e52f17ada6812048c71b659a84a5063"
     },
     {
       "path": "work/hongguo-base-frame.png",
@@ -170,6 +220,16 @@
       "path": "work/hongguo-base-market.png",
       "size": 3354387,
       "sha256": "6613f16faa34e720e650eda0672baa8cc4e9bc8ab6ad6da7641a50df3891e161"
+    },
+    {
+      "path": "work/hongguo-thumb.webp",
+      "size": 12960,
+      "sha256": "8b2dda2e5d757975399ff5b72d2533cf5df641777c4208bbe6ad2d94e273eabb"
+    },
+    {
+      "path": "work/mediaops-agent.svg",
+      "size": 7782,
+      "sha256": "e616cc6111bf0891cc1a9c73dfe301d3c7050da4603e5ac0da17a2c9eecb2f40"
     },
     {
       "path": "work/pause-lobby.png",
@@ -255,11 +315,6 @@
       "path": "work/wangliang-film-still.webp",
       "size": 64100,
       "sha256": "d89f0886281f05a686dcf1b27cef12236ce0f5fe8880fd38a538164eae9d8d8f"
-    },
-    {
-      "path": "audio/interlude.m4a",
-      "size": 5218236,
-      "sha256": "cf052993ac20a971b682bdb2345cf7055c0c7a665a7ca51aae0348570dbeac66"
     }
   ]
 }
