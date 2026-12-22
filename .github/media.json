@@ -1,5 +1,5 @@
 {
-  "source_revision": "1a3c1278a24761273b04264cce1c6298d104f269",
+  "source_revision": "5a6682c2c5b17c0331778ef085f916972b1ce620",
   "assets": [
     {
       "path": "audio/interlude.m4a",
@@ -50,21 +50,6 @@
       "path": "work/cangminghao-scene.png",
       "size": 2504373,
       "sha256": "6414ec6ec0ee5c3f3cb73545fd26207a969c29ea7eb5d73827289017d4ad09ab"
-    },
-    {
-      "path": "work/continuum-project-screen.webp",
-      "size": 36802,
-      "sha256": "90411cc274ac9ac8848a6a63d4e146ac6d381c174e7cb04b7314ffe2dbe0329d"
-    },
-    {
-      "path": "work/continuum-screen.webp",
-      "size": 26574,
-      "sha256": "b552953bdfb9fe88c2297925189b8c4fc059b11c65b667078d3e2c010deddb51"
-    },
-    {
-      "path": "work/continuum.svg",
-      "size": 8134,
-      "sha256": "2f7f9f53642227ef03d8a7d8efb642e436fd24883b70fbddf0c6a206539fb36f"
     },
     {
       "path": "work/dore-museum-forest.webp",
