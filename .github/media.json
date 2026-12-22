@@ -1,5 +1,5 @@
 {
-  "source_revision": "617f68e74388ceccbd4117a76bc5e88f66deb541",
+  "source_revision": "7951b7bf8a1c8b5d3620e8248402f6bb6a94cc99",
   "assets": [
     {
       "path": "audio/interlude.m4a",
@@ -73,13 +73,23 @@
     },
     {
       "path": "work/dore-museum-infinite-gallery-poster.webp",
-      "size": 92972,
-      "sha256": "c0472d02a70e3bc1653bc7fe0a4cdc6246e72dfcc1d46a2b84e0d7d451e7f5b2"
+      "size": 132302,
+      "sha256": "fdacea53df2a4732678035f9ab9ed9906446a19edf837afb180cb84a022babbe"
     },
     {
       "path": "work/dore-museum-infinite-gallery.mp4",
-      "size": 12229254,
-      "sha256": "480313ec1188ba294156a1205d5fa28491afc8281404bd8cc751d08bd3ef5107"
+      "size": 72977363,
+      "sha256": "8155be99a4470f69096057a204b4a887f3ae848f04bbb3658aa797bb660a2418"
+    },
+    {
+      "path": "work/dore-museum-opening-forest-poster.webp",
+      "size": 86694,
+      "sha256": "617083f07d3e522c610779f1cf8a0848bb1d487e9e9def80831d619f0c3f012c"
+    },
+    {
+      "path": "work/dore-museum-opening-forest.mp4",
+      "size": 22867043,
+      "sha256": "2e00b4d82885f45933d3028ef644c647e87a5a0f40bf93a93f51da94609759cb"
     },
     {
       "path": "work/dore-museum-oracle-hall-poster.webp",
@@ -152,16 +162,6 @@
       "sha256": "fee74232b0013b4df0dd5b4b051e03cfbb58cf8941de89c481b544e2f310e56c"
     },
     {
-      "path": "work/gene-agent-output-poster.jpg",
-      "size": 23374,
-      "sha256": "7245477ff5b8b0dc474c33c052d4ad5a2d470aa425c95d26ad3524ffcc9662b4"
-    },
-    {
-      "path": "work/gene-agent-output.mp4",
-      "size": 4671352,
-      "sha256": "a6d161ffb3f7173b56c0853b6938c1fb00b0ab6f5b27b859225a2fdee3ac5892"
-    },
-    {
       "path": "work/gene-agent-poster.jpg",
       "size": 68407,
       "sha256": "a86fb9f39bd50d18906c5bafc2ee509c1f1ebed29c18a4228cbf1f4c99257a84"
@@ -225,11 +225,6 @@
       "path": "work/hongguo-thumb.webp",
       "size": 12960,
       "sha256": "8b2dda2e5d757975399ff5b72d2533cf5df641777c4208bbe6ad2d94e273eabb"
-    },
-    {
-      "path": "work/mediaops-agent.svg",
-      "size": 7782,
-      "sha256": "e616cc6111bf0891cc1a9c73dfe301d3c7050da4603e5ac0da17a2c9eecb2f40"
     },
     {
       "path": "work/pause-lobby.png",
