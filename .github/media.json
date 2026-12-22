@@ -1,5 +1,5 @@
 {
-  "source_revision": "ee6ed6c8dfd3bd893aafa754d5ae32f2ce209b42",
+  "source_revision": "1a3c1278a24761273b04264cce1c6298d104f269",
   "assets": [
     {
       "path": "audio/interlude.m4a",
@@ -150,16 +150,6 @@
       "path": "work/film-results-preview.mp4",
       "size": 159235,
       "sha256": "104404b27fe6ae96fad98201ff47b8b08103a0ac1d1b54481983a1a61eb854db"
-    },
-    {
-      "path": "work/film-workflow-agent-screen.webp",
-      "size": 94460,
-      "sha256": "ad3459678429a6941df3a28fc4f269830fc13bb3808e7ec1ab61e6b22447811e"
-    },
-    {
-      "path": "work/film-workflow-agent.svg",
-      "size": 5142,
-      "sha256": "d16d078c6d6eef6321adbabfd3f15ca48528e8bc9d4b80062d69810822edab20"
     },
     {
       "path": "work/garden-and-nightingale-preview.mp4",

@@ -7,9 +7,9 @@ class NoRedirects(HTTPRedirectHandler):
  def redirect_request(self,*args,**kwargs): raise RuntimeError("Unexpected upstream redirect")
 origin="https://bojin-portfolio.vercel.app"
 spec=json.loads(Path(".github/media.json").read_text(encoding="utf-8-sig"))
-assert spec["source_revision"]=="ee6ed6c8dfd3bd893aafa754d5ae32f2ce209b42"
+assert spec["source_revision"]=="1a3c1278a24761273b04264cce1c6298d104f269"
 assets=spec["assets"]
-assert len(assets)==68 and len({a["path"] for a in assets})==68
+assert len(assets)==66 and len({a["path"] for a in assets})==66
 def fetch(a):
  path=Path(a["path"])
  assert len(path.parts)==2 and path.parts[0] in ("work","audio") and ".." not in path.parts
@@ -38,6 +38,6 @@ def fetch(a):
    if attempt==2: raise
    time.sleep(2)
 with ThreadPoolExecutor(max_workers=5) as pool:
- assert sum(pool.map(fetch,assets))==419105404
+ assert sum(pool.map(fetch,assets))==419005802
 assert Path("site/bojin-portfolio/work/wangliang-feature-web.mp4").stat().st_size==53471081
 
