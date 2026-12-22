@@ -1,5 +1,5 @@
 {
-  "source_revision": "7951b7bf8a1c8b5d3620e8248402f6bb6a94cc99",
+  "source_revision": "aca956383e3cdc7b66c5bd45422dab45ec02adee",
   "assets": [
     {
       "path": "audio/interlude.m4a",
@@ -52,9 +52,24 @@
       "sha256": "6414ec6ec0ee5c3f3cb73545fd26207a969c29ea7eb5d73827289017d4ad09ab"
     },
     {
+      "path": "work/continuum-project-screen.webp",
+      "size": 36802,
+      "sha256": "90411cc274ac9ac8848a6a63d4e146ac6d381c174e7cb04b7314ffe2dbe0329d"
+    },
+    {
+      "path": "work/continuum-screen.webp",
+      "size": 26574,
+      "sha256": "b552953bdfb9fe88c2297925189b8c4fc059b11c65b667078d3e2c010deddb51"
+    },
+    {
       "path": "work/continuum.svg",
       "size": 8134,
       "sha256": "2f7f9f53642227ef03d8a7d8efb642e436fd24883b70fbddf0c6a206539fb36f"
+    },
+    {
+      "path": "work/dore-museum-forest.webp",
+      "size": 125870,
+      "sha256": "936bd4d5f7cfef8063cc8a9a2db9b824660187c86aeaec63085b1dace9c8c095"
     },
     {
       "path": "work/dore-museum-heavenly-shaft-cover.webp",
@@ -102,6 +117,11 @@
       "sha256": "0aef337bcc10434f3449604c492ef12e86005e9ca27919f5b75f67d5667d9e12"
     },
     {
+      "path": "work/dore-museum-shaft.webp",
+      "size": 87450,
+      "sha256": "9005cbd503c2cff3f9c1154ac0edc7bfd6d6d2bb73c3429add6df69690404f1f"
+    },
+    {
       "path": "work/film-match.webp",
       "size": 21222,
       "sha256": "0bab32f4b7ddd2d8fcc250731a8b39e02961a9920d961ba836825c73d225129c"
@@ -130,6 +150,11 @@
       "path": "work/film-results-preview.mp4",
       "size": 159235,
       "sha256": "104404b27fe6ae96fad98201ff47b8b08103a0ac1d1b54481983a1a61eb854db"
+    },
+    {
+      "path": "work/film-workflow-agent-screen.webp",
+      "size": 81054,
+      "sha256": "067ad943287fcd966ddc1098249c9899d1ee2324e223b62b38f2f496fa73f9b1"
     },
     {
       "path": "work/film-workflow-agent.svg",
@@ -245,6 +270,11 @@
       "path": "work/pause-server.png",
       "size": 1705209,
       "sha256": "742077d06708abeb9884008ebc796a59328c21aaa1a6673b7cc7f642bf4b3136"
+    },
+    {
+      "path": "work/pause-space.png",
+      "size": 2043886,
+      "sha256": "2a8b3ec80f0649f7eafe3dce8e9d0dcac195ac1814c9b5fdcddd699697ecf302"
     },
     {
       "path": "work/pause.mp4",
